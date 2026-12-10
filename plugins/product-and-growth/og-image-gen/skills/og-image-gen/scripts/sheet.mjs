@@ -14,6 +14,8 @@ const HELP = `Build a review sheet for share images.
   node sheet.mjs compare --image <file> --label <text> [--image <file> --label <text> ...]
                          [--today <file>] [--heading <text>] --out <sheet.png>
 
+  Both modes accept --note <text> to replace the line under the heading.
+
 Options:
   --scale <n>              Device scale factor for the sheet (default: 1).
   --executable-path <file> Chromium binary (or set OG_CHROMIUM_PATH).
@@ -25,7 +27,7 @@ function parseArgs(argv) {
   const mode = argv[0];
   if (!mode || mode === '--help' || mode === '-h') { console.log(HELP); process.exit(0); }
   if (!['preview', 'compare'].includes(mode)) throw new Error(`Unknown mode: ${mode} (use preview or compare)`);
-  const opts = { mode, images: [], labels: [], scale: 1, title: '', domain: '', heading: '' };
+  const opts = { mode, images: [], labels: [], scale: 1, title: '', domain: '', heading: '', note: '' };
   for (let i = 1; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--help' || arg === '-h') { console.log(HELP); process.exit(0); }
@@ -39,6 +41,7 @@ function parseArgs(argv) {
     else if (arg === '--title') opts.title = value;
     else if (arg === '--domain') opts.domain = value;
     else if (arg === '--heading') opts.heading = value;
+    else if (arg === '--note') opts.note = value;
     else if (arg === '--scale') opts.scale = Number(value);
     else if (arg === '--executable-path') opts.executablePath = value;
     else throw new Error(`Unknown option: ${arg}`);
@@ -101,7 +104,7 @@ function previewHtml(opts) {
 .sq img{height:200px;position:absolute;left:50%;transform:translateX(-50%)}
 </style></head><body>
 <h1>Share preview check</h1>
-<p class="note">${esc(path.basename(opts.images[0]))} · <span id="dims"></span> · ${kb(opts.images[0])}. Crops and captions approximate common link previews to judge layout and legibility; they are not platform renders.</p>
+<p class="note">${esc(path.basename(opts.images[0]))} · <span id="dims"></span> · ${kb(opts.images[0])}. ${esc(opts.note || 'Crops and captions approximate common link previews to judge layout and legibility; they are not platform renders.')}</p>
 <div class="row"><div class="panel"><p class="label">Full size</p><img id="full" class="img" src="${src}" width="1200"></div></div>
 <div class="row">
   <div class="panel"><p class="label">Safe areas (shown at 600 px)</p>
@@ -139,7 +142,7 @@ function compareHtml(opts) {
   }).join('\n');
   return `<!doctype html><html><head><style>${BASE_CSS}</style></head><body>
 <h1>${esc(opts.heading || 'Share image options')}</h1>
-<p class="note">Each option at 840 px, at 400 px (a typical feed preview) and as a centered square crop.</p>
+<p class="note">${esc(opts.note || 'Each option at 840 px, at 400 px (a typical feed preview) and as a centered square crop.')}</p>
 ${rows}
 <script>document.querySelectorAll('img[data-i]').forEach(i=>{const s=()=>{const m=document.getElementById('m'+i.dataset.i);m.textContent=i.naturalWidth+' × '+i.naturalHeight+' px · '+m.textContent};i.complete?s():i.onload=s;});</script>
 </body></html>`;
