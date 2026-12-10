@@ -67,7 +67,7 @@ const BASE_CSS = `
 *{box-sizing:border-box;margin:0}
 body{background:#f4f4f2;color:#1b1b1f;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:32px;width:max-content}
 h1{font-size:26px;font-weight:700;margin-bottom:6px}
-.note{color:#4a4a52;font-size:15px;margin-bottom:24px}
+.note{color:#4a4a52;font-size:15px;margin-bottom:24px;max-width:1240px}
 .label{font-size:15px;font-weight:600;color:#33333a;margin:0 0 8px}
 .meta{font:13px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:#4a4a52;margin-top:6px}
 .row{display:flex;gap:28px;align-items:flex-start;margin-bottom:28px}
