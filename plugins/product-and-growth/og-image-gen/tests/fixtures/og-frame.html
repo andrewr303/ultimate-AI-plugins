@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- Synthetic render surface for smoke-testing scripts/capture.mjs and scripts/sheet.mjs.
+     ?v=a and ?v=b select two layouts; ?v=broken renders a missing image to exercise failure. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<style>
+  body{margin:0;background:#222}
+  [data-og-frame]{box-sizing:border-box;width:1200px;height:630px;overflow:hidden;position:relative;background:#101018;color:#f4f4f8;
+    font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+  .mark{width:160px;height:160px;border-radius:40px;background:linear-gradient(135deg,#7c5cff,#22c3ee)}
+  h1{margin:0;font-size:72px;letter-spacing:-0.02em}
+  .b{flex-direction:row;justify-content:flex-start;padding:0 90px;gap:48px;background:#f6f3ea;color:#16161c}
+  .b h1{font-size:88px;max-width:700px;line-height:1.02}
+</style></head><body>
+<div data-og-frame id="frame"><div class="mark"></div><h1>Synthetic Brand</h1></div>
+<script>
+  const v = new URLSearchParams(location.search).get('v') || 'a';
+  const frame = document.getElementById('frame');
+  if (v === 'b') { frame.className = 'b'; frame.querySelector('h1').textContent = 'Ship share cards that read.'; }
+  if (v === 'broken') { const img = document.createElement('img'); img.src = 'missing-asset.png'; frame.append(img); }
+</script>
+</body></html>

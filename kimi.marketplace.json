@@ -77,6 +77,11 @@
       "source": "./plugins/product-and-growth/marketing-page-studio"
     },
     {
+      "id": "og-image-gen",
+      "displayName": "OG Image Gen",
+      "source": "./plugins/product-and-growth/og-image-gen"
+    },
+    {
       "id": "product-demo-studio",
       "displayName": "Product Demo Studio",
       "source": "./plugins/product-and-growth/product-demo-studio"
