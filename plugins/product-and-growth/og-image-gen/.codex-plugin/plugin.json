@@ -1,0 +1,28 @@
+{
+  "name": "og-image-gen",
+  "version": "1.0.0",
+  "description": "Create a site's social share image (Open Graph, X card, iMessage and chat link previews) from its real brand, fonts and product UI, capture it with Playwright, and wire and verify the meta tags.",
+  "keywords": [
+    "open-graph",
+    "social-preview",
+    "og-image",
+    "meta-tags",
+    "playwright"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OG Image Gen",
+    "shortDescription": "Social share images and tags",
+    "longDescription": "Build the picture a link shows when it is shared on iMessage, X, LinkedIn, Facebook, Slack, Discord or WhatsApp. The card is a real 1200x630 page in your project's own stack, so it uses the shipped logo, fonts, colors and components. Bundled scripts capture it with Playwright, show it at thumbnail size and in platform-style crops, compare several variations side by side, and check the image file and served tags against a dated table of platform limits. Nothing is invented: no fake metrics, features or logos.",
+    "category": "Creativity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Create a new default social share image for this site and update the Open Graph and X card tags.",
+      "Give me five share image options for this site side by side, then publish the one I pick.",
+      "Find out why links to this site show the wrong preview image and fix the tags."
+    ]
+  },
+  "author": {
+    "name": "Andrew Rodriguez"
+  }
+}

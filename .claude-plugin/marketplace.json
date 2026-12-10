@@ -98,6 +98,12 @@
       "category": "Product & Growth"
     },
     {
+      "name": "og-image-gen",
+      "source": "./plugins/product-and-growth/og-image-gen",
+      "description": "Create a site's social share image (Open Graph, X card, iMessage and chat link previews) from its real brand, fonts and product UI, capture it with Playwright, and wire and verify the meta tags.",
+      "category": "Product & Growth"
+    },
+    {
       "name": "product-demo-studio",
       "source": "./plugins/product-and-growth/product-demo-studio",
       "description": "Produce evidence-backed product videos, social variants, captions and reproducible render receipts.",

@@ -2,7 +2,7 @@
 
 ![Ultimate AI Plugins catalog banner](docs/assets/catalog-banner.jpg)
 
-Give coding agents a workflow to follow. The catalog includes 21 plugins for
+Give coding agents a workflow to follow. The catalog includes 22 plugins for
 writing documentation, planning delivery, reviewing code and sites, building
 Apple apps, and producing launch materials. Each plugin README names the
 starting skill, a first prompt, and any tools it needs.
@@ -114,6 +114,7 @@ Each plugin page includes a first prompt, the entry skill, and package-specific 
 | [Creator Intelligence](plugins/product-and-growth/creator-intelligence/README.md) | `creator-research` | Discovers and vets creators using public content and public business contact data. Includes transparent scoring, comment and transcript analysis, competitor research, trend discovery, and optional ScrapeCreators workflows. |
 | [Freelance Legend](plugins/product-and-growth/freelance-legend/README.md) | `freelance-legend` | Evaluates freelance leads, develops scoped proposals, and guides client communication and delivery. It uses a local freelancer profile and ships fictional examples. |
 | [Marketing Page Studio](plugins/product-and-growth/marketing-page-studio/README.md) | `marketing-page-studio` | Builds marketing sites around product evidence, an audience and conversion story, and interactive demonstrations. Includes composition and scroll workflows plus steps for checking claims and browser behavior. |
+| [OG Image Gen](plugins/product-and-growth/og-image-gen/README.md) | `og-image-gen` | Builds a site's social share image as a real page in its own stack, from its logo, fonts and product screens, and wires the Open Graph and X card tags. Bundled scripts capture it with Playwright, compare variations, preview platform-style crops, and check the file and served tags. A browser and the project's dev server are needed for capture. |
 | [Product Demo Studio](plugins/product-and-growth/product-demo-studio/README.md) | `product-demo-studio` | Produces product-demo scripts, storyboards, footage plans, captions, and social variants. Its Python tooling supports render and delivery receipts. Real capture and render work uses a browser and media tools such as FFmpeg. |
 | [SEO GEO God](plugins/product-and-growth/seo-geo-god/README.md) | `seo-geo-god` | Audits and changes site implementation for crawlability, rendered metadata, canonical URLs, structured data, sitemaps, international targeting, and AI-crawler access. Its Python CLI supports offline checks and CI gates. |
 

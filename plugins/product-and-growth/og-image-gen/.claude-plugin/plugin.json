@@ -1,0 +1,15 @@
+{
+  "name": "og-image-gen",
+  "version": "1.0.0",
+  "description": "Create a site's social share image (Open Graph, X card, iMessage and chat link previews) from its real brand, fonts and product UI, capture it with Playwright, and wire and verify the meta tags.",
+  "keywords": [
+    "open-graph",
+    "social-preview",
+    "og-image",
+    "meta-tags",
+    "playwright"
+  ],
+  "author": {
+    "name": "Andrew Rodriguez"
+  }
+}

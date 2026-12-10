@@ -1,0 +1,6 @@
+interface:
+  display_name: OG Image Gen
+  short_description: Social share images and tags
+  default_prompt: Create a new default social share image for this site from its real brand and product, and update the Open Graph and X card tags.
+policy:
+  allow_implicit_invocation: true
