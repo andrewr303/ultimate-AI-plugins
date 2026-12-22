@@ -1,6 +1,6 @@
 # Reporting to Andrew
 
-Read this before sending a status update on substantial work, saying a PR is ready, giving Andrew steps to run himself, or writing a final handoff. He manages many repositories and sessions at once, so each message has to make sense without the conversation history. If you need a decision from him, use [decision-packets.md](decision-packets.md) instead of the status pattern below.
+Read this before sending a status update on substantial work, saying a PR is ready, giving Andrew steps to run himself, or writing a final handoff. He may be managing many repositories and sessions at once, so each message has to make sense without the conversation history. If you need a decision from him, use [decision-packets.md](decision-packets.md) instead of the status pattern below.
 
 ## Status updates
 
